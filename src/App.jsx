@@ -9,8 +9,8 @@ const projects = [
     description:
       "A browser-based igbo language learning web app built with TypeScript, Next.js and Python.",
     status: "Completed",
-    link: "",
-    linkLabel: "Add project link",
+    link: "https://github.com/TreasureGabriel15/Chirp.git",
+    linkLabel: "Project link",
   },
   {
     number: "02",
@@ -19,38 +19,48 @@ const projects = [
     description:
       "An income and expenditure expense tracker.",
     status: "Completed",
-    link: "",
-    linkLabel: "Add project link",
+    link: "https://github.com/TreasureGabriel15/Pennywise.git",
+    linkLabel: "Project link",
   },
   {
     number: "03",
+    name: "PRSentry",
+    category: "Learning Journal",
+    description:
+      "A learning journal",
+    status: "Completed",
+    link: "https://github.com/AdahJerrie/prsentry.git",
+    linkLabel: "Project link",
+  },
+  {
+    number: "04",
     name: "Snaplink",
     category: "URL · Python",
     description:
       "A URL shortener.",
     status: "Completed",
-    link: "",
-    linkLabel: "Add project link",
-  },
-  {
-    number: "04",
-    name: "AngelOS",
-    category: "Linux · Systems exploration",
-    description:
-      "An exploration of building a customized Linux-based AI operating system and understanding its build layers.",
-    status: "Completed",
-    link: "",
+    link: "https://github.com/TreasureGabriel15/Snaplink.git",
     linkLabel: "Add project link",
   },
   {
     number: "05",
+    name: "AngelOS",
+    category: "Linux · Systems exploration",
+    description:
+      "An exploration of building a customized Linux-based AI operating system and understanding its build layers.",
+    status: "In progress",
+    link: "https://github.com/TreasureGabriel15/Angelos.git",
+    linkLabel: "Project link",
+  },
+  {
+    number: "06",
     name: "AI Engineering Journey",
     category: "Learning Journal",
     description:
       "A learning journal",
     status: "In progress",
-    link: "",
-    linkLabel: "Add project link",
+    link: "https://github.com/TreasureGabriel15/AI-engineering-journey.git",
+    linkLabel: "Project link",
   },
 ];
 
