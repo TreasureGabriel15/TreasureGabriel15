@@ -27,7 +27,7 @@ const projects = [
     name: "PRSentry",
     category: "Learning Journal",
     description:
-      "A learning journal",
+      "PRSentry automatically analyzes GitHub pull requests.",
     status: "Completed",
     link: "https://github.com/AdahJerrie/prsentry.git",
     linkLabel: "Project link",
