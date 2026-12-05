@@ -1,95 +1,438 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="CV of Treasure Gabriel." />
-  <title>CV — Treasure Gabriel</title>
+  <meta name="description" content="Professional CV of Treasure Gabriel, Software Developer." />
+  <title>Treasure Gabriel | CV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
   <style>
-    *{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#242620;font:15px/1.7 Arial,sans-serif}
-    main{max-width:850px;margin:55px auto;padding:55px;background:#fff}
-    h1{font-size:38px;line-height:1.1;margin:0 0 8px}h2{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid #ddd;padding-bottom:8px;margin-top:32px}
-    p{margin:8px 0}.muted{color:#666}.contact{font-size:13px}.item{margin:16px 0}.item strong{display:block}
-    a{color:inherit}.back{display:inline-block;margin-bottom:25px;text-decoration:none}
-    @media(max-width:650px){main{margin:0;padding:28px 22px}}
-    @media print{body{background:#fff}main{margin:0;padding:0;max-width:none} .back{display:none}}
+    :root {
+      --ink: #20211f;
+      --muted: #777970;
+      --paper: #f5f4ef;
+      --line: #deded5;
+      --green: #536b50;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #eaeae2;
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+    }
+
+    .toolbar {
+      width: min(900px, calc(100% - 40px));
+      margin: 25px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .print-button {
+      background: var(--ink);
+      color: white;
+      border: 0;
+      padding: 12px 20px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 12px;
+    }
+
+    .print-button:hover { background: var(--green); }
+
+    .cv {
+      width: min(900px, calc(100% - 40px));
+      margin: 0 auto 50px;
+      padding: 65px 75px;
+      background: var(--paper);
+      box-shadow: 0 8px 40px rgba(0,0,0,.06);
+    }
+
+    .eyebrow {
+      font: 10px "DM Mono", monospace;
+      letter-spacing: 1.7px;
+      color: var(--green);
+      text-transform: uppercase;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 30px;
+    }
+
+    h1 {
+      font: 500 52px/1.15 "Playfair Display", Georgia, serif;
+      letter-spacing: -1.5px;
+      margin: 15px 0 8px;
+    }
+
+    .headline {
+      font-size: 13px;
+      color: var(--green);
+      font-weight: 600;
+      letter-spacing: .3px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 20px;
+      margin-top: 22px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .contact a:hover { color: var(--green); }
+
+    section { margin-top: 30px; }
+
+    h2 {
+      font: 10px "DM Mono", monospace;
+      letter-spacing: 1.7px;
+      color: var(--green);
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 9px;
+      margin: 0 0 15px;
+    }
+
+    p {
+      font-size: 12px;
+      color: #55574f;
+      margin: 0;
+      line-height: 1.85;
+    }
+
+    .project { margin-bottom: 19px; }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 15px;
+    }
+
+    h3 {
+      font-size: 13px;
+      margin: 0 0 3px;
+      font-weight: 700;
+    }
+
+    .project-type {
+      font: 9px "DM Mono", monospace;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .project-description {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    ul {
+      padding-left: 17px;
+      margin: 7px 0 0;
+    }
+
+    li {
+      font-size: 11px;
+      line-height: 1.8;
+      color: #55574f;
+      padding-left: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 125px 1fr;
+      gap: 10px 15px;
+    }
+
+    .skill-name {
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .skill-detail {
+      font-size: 11px;
+      color: #66685f;
+    }
+
+    .education-item { margin-bottom: 12px; }
+    .education-item p { font-size: 11px; }
+
+    .footer-note {
+      border-top: 1px solid var(--line);
+      margin-top: 35px;
+      padding-top: 15px;
+      font: 9px "DM Mono", monospace;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .cv { padding: 35px 25px; }
+      h1 { font-size: 40px; }
+
+      .project-header { display: block; }
+
+      .project-type {
+        display: block;
+        margin-bottom: 7px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 3px;
+      }
+
+      .skill-detail { margin-bottom: 10px; }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+
+      body { background: white; }
+      .toolbar { display: none; }
+
+      .cv {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      section, .project, .education-item {
+        break-inside: avoid;
+      }
+
+      a { color: inherit; }
+    }
   </style>
 </head>
+
 <body>
-<main>
-  <a class="back" href="/">← Back to portfolio</a>
-  <header>
-    <h1>Treasure Gabriel</h1>
-    <p><strong>AI Engineer</strong> · Software Engineering · Machine Learning</p>
-    <p class="contact">Nigeria · YOUR_EMAIL@example.com · github.com/TreasureGabriel15 · YOUR_LINKEDIN_URL</p>
-  </header>
 
-  <section>
-    <h2>Professional Profile</h2>
-    <p>
-      Aspiring AI engineer developing a foundation in software engineering,
-      intelligent systems, and computer systems. Interested in building
-      practical software, understanding technical fundamentals, and applying
-      structured problem-solving to engineering challenges.
-    </p>
-    <!-- Rewrite this summary to reflect your current, demonstrable experience. -->
-  </section>
+  <div class="toolbar">
+    <a href="/" class="back-link">← Back to portfolio</a>
+    <button class="print-button" onclick="window.print()">
+      Download / Print CV ↓
+    </button>
+  </div>
 
-  <section>
-    <h2>Technical Skills</h2>
-    <p><strong>Programming:</strong> Python, Go, JavaScript, HTML, CSS</p>
-    <p><strong>Systems:</strong> Linux, networking, operating-system fundamentals</p>
-    <p><strong>Currently learning:</strong> Vue, React, AI engineering, machine learning</p>
-    <!-- Add a tool or framework only when you can explain and use it. -->
-  </section>
+  <main class="cv">
 
-  <section>
-    <h2>Selected Projects</h2>
-    <div class="item">
-      <strong>AI Engineering Journey</strong>
-      <span class="muted">Personal learning and implementation repository</span>
-      <p>Documenting AI engineering study, technical implementations, experiments, and progress.</p>
-      <p><a href="https://github.com/TreasureGabriel15/AI-engineering-journey">GitHub repository</a></p>
+    <header>
+      <div class="eyebrow">Curriculum Vitae</div>
+
+      <h1>Treasure Gabriel</h1>
+
+      <div class="headline">
+        Software Developer | Backend Engineering
+      </div>
+
+      <div class="contact">
+        <span>Benue State, Nigeria</span>
+        <a href="mailto:treasuregabriel76iel@gmail.com">
+          treasuregabriel76iel@gmail.com
+        </a>
+        <a href="https://github.com/TreasureGabriel15">GitHub</a>
+        <a href="https://www.linkedin.com/in/treasure-gabriel-b41850315/">LinkedIn</a>
+        <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+
+      <p>
+        Software developer focused on building practical software systems
+        and exploring the engineering principles behind them. Interested
+        in backend engineering, full-stack development, artificial
+        intelligence and operating systems. Experienced in independent
+        software projects involving Go, Python, JavaScript, React and
+        Linux-based environments, with an interest in language technology
+        and AI-driven applications. Approaches engineering through
+        practical experimentation, problem-solving and continuous
+        technical development.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-name">Programming</div>
+        <div class="skill-detail">
+          Go, Python, JavaScript
+        </div>
+
+        <div class="skill-name">Frontend</div>
+        <div class="skill-detail">
+          HTML, CSS
+        </div>
+
+        <div class="skill-name">Backend</div>
+        <div class="skill-detail">
+          Python, Go, API development
+        </div>
+
+        <div class="skill-name">Systems</div>
+        <div class="skill-detail">
+          Linux, operating system fundamentals, computer architecture
+        </div>
+
+        <div class="skill-name">Tools</div>
+        <div class="skill-detail">
+          Git, GitHub, Linux command line, Buildroot
+        </div>
+
+        <div class="skill-name">Engineering</div>
+        <div class="skill-detail">
+          Backend development, software architecture,
+          AI integration, language technology
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+
+      <div class="project">
+        <div class="project-header">
+          <h3>Pennywise — Expense Tracking Application</h3>
+          <span class="project-type">Independent Project</span>
+        </div>
+
+        <div class="project-description">
+          Python · Application Development · Expense Tracking
+        </div>
+
+        <ul>
+          <li>
+            Developing an application for recording and monitoring
+            personal expenses.
+          </li>
+          <li>
+            Exploring application features for organizing financial
+            records and tracking spending.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3>SnapLink — URL Shortener</h3>
+          <span class="project-type">Independent Project</span>
+        </div>
+
+        <div class="project-description">
+          Python · Backend Development · Web Technologies
+        </div>
+
+        <ul>
+          <li>
+            Building a URL-shortening application using Python.
+          </li>
+          <li>
+            Implementing functionality for converting long URLs into
+            shorter, shareable links.
+          </li>
+          <li>
+            Exploring backend logic and web application development
+            without relying on specialized frontend frameworks.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3>Chirp — AI Conversational Igbo Learning</h3>
+          <span class="project-type">Independent Project</span>
+        </div>
+
+        <div class="project-description">
+          Artificial Intelligence · Language Technology · Igbo (Ọnwụ Orthography)
+        </div>
+
+        <ul>
+          <li>
+            Developing an AI-powered conversational learning application
+            for Central Igbo (Igbo Izugbe).
+          </li>
+          <li>
+            Focusing on conversational language learning using
+            standardized Ọnwụ orthography.
+          </li>
+          <li>
+            Exploring AI applications for language learning and
+            culturally relevant language technology.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3>AngelOS — Customized Linux Operating System</h3>
+          <span class="project-type">Independent Project</span>
+        </div>
+
+        <div class="project-description">
+          Linux · Buildroot · Operating Systems · Systems Engineering
+        </div>
+
+        <ul>
+          <li>
+            Customizing a Linux-based operating system for programming
+            and technical workflows using Buildroot.
+          </li>
+          <li>
+            Exploring kernel configuration, root filesystem generation
+            and operating system components.
+          </li>
+          <li>
+            Working with system build configurations and Linux-based
+            development environments.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Development</h2>
+
+      <div class="education-item">
+        <h3>Learn2Earn / TalentNation</h3>
+        <p>AI Engineering Training</p>
+        <p>Programme status: [Current status]</p>
+        <p>Dates: [Start year – Present]</p>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      TREASURE GABRIEL · SOFTWARE DEVELOPMENT · BENUE STATE, NIGERIA
     </div>
-    <div class="item">
-      <strong>Happy Eater</strong>
-      <span class="muted">Browser game · Go · JavaScript · HTML · CSS</span>
-      <p>A browser-based arcade game using a Go server and a JavaScript game interface.</p>
-      <p>Project URL: ADD YOUR PROJECT URL</p>
-    </div>
-    <div class="item">
-      <strong>Candy-Craft</strong>
-      <span class="muted">Game concept / development</span>
-      <p>A color-matching puzzle game concept involving board logic, matching rules, and scoring.</p>
-      <p>Project URL: ADD YOUR PROJECT URL</p>
-    </div>
-    <div class="item">
-      <strong>Angelbaby / Buildroot</strong>
-      <span class="muted">Linux systems exploration</span>
-      <p>Exploring Buildroot and the structure involved in producing a customized Linux system.</p>
-      <p>Project URL: ADD YOUR PROJECT URL</p>
-    </div>
-  </section>
 
-  <section>
-    <h2>Education</h2>
-    <div class="item">
-      <strong>ADD SCHOOL / QUALIFICATION</strong>
-      <span class="muted">Institution · Location · Dates</span>
-      <p>Add relevant qualifications, dates, and achievements here.</p>
-    </div>
-  </section>
+  </main>
 
-  <section>
-    <h2>Additional Experience</h2>
-    <p>Add relevant programs, fellowships, volunteering, awards, or technical communities. Include dates and your actual contribution.</p>
-  </section>
-
-  <section>
-    <h2>Interests</h2>
-    <p>AI engineering, machine learning, software engineering, Linux and computer systems.</p>
-  </section>
-  <p class="muted" style="font-size:12px;margin-top:35px">To save as PDF: open this page in your browser and choose Print → Save as PDF.</p>
-</main>
 </body>
 </html>

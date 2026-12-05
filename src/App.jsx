@@ -4,30 +4,50 @@ import "./App.css";
 const projects = [
   {
     number: "01",
-    name: "Happy Eater",
-    category: "Browser game · Go · JavaScript",
+    name: "Chirp",
+    category: "Language site · Python · TypeScript",
     description:
-      "A browser-based arcade game built with a Go server and a JavaScript-driven game interface.",
-    status: "Project",
+      "A browser-based igbo language learning web app built with TypeScript, Next.js and Python.",
+    status: "Completed",
     link: "",
     linkLabel: "Add project link",
   },
   {
     number: "02",
-    name: "Candy-Craft",
-    category: "Game logic · JavaScript / Python",
+    name: "Pennywise",
+    category: "Finance · Python",
     description:
-      "A color-matching puzzle game concept focused on board logic, matching rules, and scoring.",
-    status: "In development",
+      "An income and expenditure expense tracker.",
+    status: "Completed",
     link: "",
     linkLabel: "Add project link",
   },
   {
     number: "03",
-    name: "Angelbaby / Buildroot",
+    name: "Snaplink",
+    category: "URL · Python",
+    description:
+      "A URL shortener.",
+    status: "Completed",
+    link: "",
+    linkLabel: "Add project link",
+  },
+  {
+    number: "04",
+    name: "AngelOS",
     category: "Linux · Systems exploration",
     description:
       "An exploration of building a customized Linux-based AI operating system and understanding its build layers.",
+    status: "Completed",
+    link: "",
+    linkLabel: "Add project link",
+  },
+  {
+    number: "05",
+    name: "AI Engineering Journey",
+    category: "Learning Journal",
+    description:
+      "A learning journal",
     status: "In progress",
     link: "",
     linkLabel: "Add project link",
@@ -37,7 +57,7 @@ const projects = [
 const skills = [
   { group: "Programming", items: ["Python","Go", "JavaScript", "HTML", "CSS"] },
   { group: "Systems", items: ["Linux", "Networking", "Operating systems"] },
-  { group: "Currently exploring", items: ["AI engineering", "Machine learning", "React"] },
+  { group: "Currently exploring", items: ["AI engineering", "Machine learning", "React", "Supabase", "Docker", "Vue"] },
 ];
 
 function ArrowIcon() {
@@ -225,8 +245,8 @@ export default function App() {
             <p>I'm interested in connecting with people building and exploring technology.</p>
             <div className="contact-links">
               <a href="https://github.com/TreasureGabriel15" target="_blank" rel="noreferrer">GitHub <ArrowIcon /></a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <ArrowIcon /></a>
-              <a href="mailto:YOUR_EMAIL@example.com">Email <ArrowIcon /></a>
+              <a href="https://www.linkedin.com/in/treasure-gabriel-b41850315/" target="_blank" rel="noreferrer">LinkedIn <ArrowIcon /></a>
+              <a href="mailto:treasuregabriel76iel@gmail.com">Email <ArrowIcon /></a>
             </div>
           </div>
         </section>
