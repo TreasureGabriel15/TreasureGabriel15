@@ -8,7 +8,7 @@ const projects = [
     category: "Language site · Python · TypeScript",
     description:
       "A browser-based igbo language learning web app built with TypeScript, Next.js and Python.",
-    status: "Completed",
+    status: "In Progress",
     link: "https://github.com/TreasureGabriel15/Chirp.git",
     linkLabel: "Project link",
   },
